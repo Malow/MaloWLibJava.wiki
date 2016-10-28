@@ -1,0 +1,1 @@
+Use https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/BlockingQueue.html instead of the manually implemented version in MaloWProcess.
